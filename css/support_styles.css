@@ -1,0 +1,291 @@
+@font-face {
+    font-family: "vazir";
+    src: url(../vazir-font-v16.1.0/Vazir-Medium.woff2);
+
+}
+
+body {
+    font-family: "vazir";
+    height: 100vh;
+    background-color: rgba(255, 255, 255, 0.685);
+    margin: 0;
+    padding: 0;
+}
+
+.support_head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    margin-inline: 30px;
+}
+
+.right_box{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+    opacity: 0.7;
+}
+
+.back{
+    background-color: rgb(51, 51, 51);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 5px 10px 5px 10px;
+}
+
+
+/* From Uiverse.io by Yaya12085 */ 
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 350px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  position: relative;
+}
+
+.title {
+  font-size: 28px;
+  justify-content: end;
+  color: royalblue;
+  font-weight: 600;
+  letter-spacing: -1px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+}
+
+.title::before,.title::after {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  left: 0px;
+  background-color: royalblue;
+}
+
+.title::before {
+  width: 18px;
+  height: 18px;
+  background-color: royalblue;
+}
+
+.title::after {
+  width: 18px;
+  height: 18px;
+  animation: pulse 1s linear infinite;
+}
+
+.message, .signin {
+  color: rgba(88, 87, 87, 0.822);
+  font-size: 14px;
+}
+
+.signin {
+  text-align: center;
+}
+
+.signin a {
+  color: royalblue;
+}
+
+.signin a:hover {
+  text-decoration: underline royalblue;
+}
+
+.flex {
+  display: flex;
+  width: 100%;
+  gap: 6px;
+}
+
+.form label {
+  position: relative;
+}
+
+.form label .input {
+  width: 100%;
+  padding: 10px 10px 20px 10px;
+  outline: 0;
+  border: 1px solid rgba(105, 105, 105, 0.397);
+  border-radius: 10px;
+}
+
+.form label .input + span {
+  position: absolute;
+  left: 10px;
+  top: 15px;
+  color: grey;
+  font-size: 0.9em;
+  cursor: text;
+  transition: 0.3s ease;
+}
+
+.form label .input:placeholder-shown + span {
+  top: 15px;
+  right: 0px;
+  font-size: 0.9em;
+}
+
+.form label .input:focus + span,.form label .input:valid + span {
+  top: 30px;
+  right: 0px;
+  font-size: 0.7em;
+  font-weight: 600;
+}
+
+.form label .input:valid + span {
+  color: green;
+}
+
+.submit {
+  border: none;
+  outline: none;
+  background-color: royalblue;
+  padding: 10px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  transform: .3s ease;
+}
+
+.submit:hover {
+  background-color: rgb(56, 90, 194);
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(0.9);
+    opacity: 1;
+  }
+
+  to {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+.form{
+    text-align: right;
+    border: solid 1px rgba(117, 117, 117, 0.767);
+    padding-inline: 15%;
+    padding-bottom: 60px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+input{
+    text-align: center;
+    padding-right: 20px;
+    font-family: "Vazir";
+}
+
+.body_box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 30px;
+    margin-top: 10px;
+}
+
+
+.body_right{
+    border: solid 1px rgba(100, 100, 100, 0.795);
+    height: 476px;
+    width: 30%;
+    border-radius: 10px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+.message_up{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    background-color: rgba(0, 162, 255, 0.178);
+    padding-inline: 20px;
+    gap: 10px;
+    color: rgb(61, 61, 61);
+    border-radius: 10px 10px 0px 0px;
+}
+
+.admin_message{
+    background-color: rgba(0, 20, 66, 0.712);
+    color: #ffffff;
+    padding: 3px;
+    width: 70%;
+    height: auto;
+    font-size: 0.8em;
+    text-align: right;
+    padding-right: 10px;
+    border-radius: 5px;
+    position: relative;
+    animation: message 1.5s ease alternate;
+}
+
+@keyframes message {
+    from{opacity: 0;transform: translateY(170px);}
+    to{opacity: 1;transform: translateY(0px);}
+}
+
+.bg_admess{
+    display: flex;
+    justify-content: end;
+    margin-top: 10px;
+    padding-inline: 8px;
+    
+}
+
+.bg_admess2{
+    display: flex;
+    justify-content: start;
+    margin-top: 10px;
+    padding-inline: 8px;
+    
+}
+
+.cube{
+    background-color: rgba(72, 88, 123, 1);
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    rotate: 45deg;
+    border-radius: 20px 0px 20px 20px;
+    right: -3px;
+}
+
+.cube2{
+    background-color: rgba(86, 170, 181, 1);
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    rotate: 45deg;
+    border-radius: 20px 20px 20px 0px;
+    left: -3px;
+    top: 1px;
+}
+
+.user_message{
+    background-color: rgba(0, 138, 156, 0.712);
+    color: #ffffff;
+    padding: 3px;
+    padding-inline: 8px;
+    height: auto;
+    font-size: 0.8em;
+    text-align: center;
+    padding-right: 10px;
+    border-radius: 5px;
+    position: relative;
+    width: 70%;
+    animation: message 1.5s ease alternate;
+    display: none;
+}
+
+button{
+    font-family: "Vazir";
+}

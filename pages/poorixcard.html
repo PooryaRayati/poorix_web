@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/respansive.css">
+    <title>POORIX.ir</title>
+</head>
+
+<body>
+    <div class="line">
+        <span id="mahsol">ثبت نام <b style="color: rgb(255, 196, 0);">پوریکس کارت</b> </span>
+    </div>
+    <div class="bg_card">
+        <div class="poorix_card">
+            <div class="info_card">
+                <h2>پوریکس کارت</h2>
+                <p>با این کارت شما میتوانید در سایت برای پرداخت از این کارت استفاده کنید و یا به صورت حضوری از آن
+                    استفاده
+                    کنید </p>
+                <div class="mazaya">
+
+                    <div>
+                        <h2> پوریکس کارت</h2>
+                        <p>صد هزار تومان تخفیف در هر خرید</p>
+                        <p>صرفه جویی در پرداخت</p>
+                        <p>برخورداری از کد تخفیف های بیشتر</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="compelet">
+        <div class="fulse">
+            <svg id="fulse" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+                <path fill="currentColor"
+                    d="M14.95 6.46L11.41 10l3.54 3.54l-1.41 1.41L10 11.42l-3.53 3.53l-1.42-1.42L8.58 10L5.05 6.47l1.42-1.42L10 8.58l3.54-3.53z" />
+            </svg>
+        </div>
+        <div class="compelet_text">
+            <p>سفارش با موفقیت <b>ثبت</b> شد</p>
+        </div>
+    </div>
+    <div class="poorixcard_buy">
+            <form action="" method="post">
+                <span id="mahsol" name="type">پوریکس کارت</span>
+                <br>
+                <div class="inp">
+                    <div class="small_inp">
+                        <small>:نام و نام خانوادگی</small>
+
+                    </div>
+                    <div class="inp_bg">
+                        <input type="text" id="name">
+                    </div>
+                </div>
+                <br>
+                <div class="inp">
+                    <div class="small_inp">
+                        <svg class="fulse2" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24">
+                            <g fill="currentColor">
+                                <path
+                                    d="M8.478 8.478a1 1 0 0 1 1.414 0l2.154 2.153l2.153-2.153a1 1 0 1 1 1.414 1.414l-2.153 2.154l2.153 2.153a1 1 0 0 1-1.414 1.414l-2.153-2.153l-2.154 2.153A1 1 0 0 1 8.478 14.2l2.153-2.153l-2.153-2.154a1 1 0 0 1 0-1.414" />
+                                <path fill-rule="evenodd"
+                                    d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10S17.523 2 12 2M4 12a8 8 0 1 1 16 0a8 8 0 0 1-16 0"
+                                    clip-rule="evenodd" />
+                            </g>
+                        </svg>
+                        <small>: شماره تلفن</small>
+                    </div>
+                    <div class="inp_bg">
+                        <input type="text" id="phone">
+                    </div>
+                </div>
+                <br>
+                <div class="inp">
+                    <div class="small_inp">
+                        <svg class="fulse2" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24">
+                            <g fill="currentColor">
+                                <path
+                                    d="M8.478 8.478a1 1 0 0 1 1.414 0l2.154 2.153l2.153-2.153a1 1 0 1 1 1.414 1.414l-2.153 2.154l2.153 2.153a1 1 0 0 1-1.414 1.414l-2.153-2.153l-2.154 2.153A1 1 0 0 1 8.478 14.2l2.153-2.153l-2.153-2.154a1 1 0 0 1 0-1.414" />
+                                <path fill-rule="evenodd"
+                                    d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10S17.523 2 12 2M4 12a8 8 0 1 1 16 0a8 8 0 0 1-16 0"
+                                    clip-rule="evenodd" />
+                            </g>
+                        </svg>
+                       
+                        <small>: مبلغ  را  ابتدا به شماره کارت  6037698103769209 واریز کنید</small>
+                    </div>
+                    <div class="inp_bg">
+                        <input type="text" id="money" placeholder="مبلغ را وارد کنید مثل:200000">
+                    </div>
+                </div>
+                <br>
+                <div class="inp">
+                    <div class="address_div">
+                        <div class="small_inp">
+                            <small>:آدرس محل شما</small>
+
+                        </div>
+                        <div class="inp_bg">
+                            <textarea name="address" class="explain" placeholder="آدرس را وارد کنید"></textarea>
+                        </div>
+                    </div>
+                </div>
+                <br>
+
+                <div class="check_boxes">
+                    <div class="check_boxes_style">
+                        <input type="radio" id="check1" name="chkbx" onclick="handleCheckbox(this, 'check2') , tp()">
+                        <label for="check1">تحویل مستقیم از پوریکس</label>
+                    </div>
+                    <hr style="width: 50%;">
+                    <div class="check_boxes_style">
+                        <input type="radio" id="check2" name="chkbx" onclick="handleCheckbox(this, 'check1') , ty()">
+                        <label for="check2">ارسال به محل شما </label>
+                    </div>
+                </div>
+                
+
+                <div class="g">
+                    <button type="submit" class="taeed_icon">
+                        <svg id="svg" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 1200 1200">
+                            <path fill="currentColor"
+                                d="M600 0C268.629 0 0 268.629 0 600s268.629 600 600 600s600-268.629 600-600S931.371 0 600 0m257.446 281.03l124.657 124.658l-389.354 389.43L468.823 918.97L344.165 794.312l-126.27-126.344l123.853-123.853l126.27 126.343z" />
+                        </svg>
+                    </button>
+                </div>
+            </form>
+        </div>
+        <br>
+        <br>
+    <script src="../js/poorix_card.js"></script>
+</body>
+
+</html>

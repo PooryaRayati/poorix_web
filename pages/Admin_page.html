@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/admin_page.css">
+    <title>POORIX.ir</title>
+</head>
+
+<body>
+    <button id="menu_but"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 5L19 19M5 19L19 5"><animate fill="freeze" attributeName="d" dur="0.4s" values="M5 5L19 19M5 19L19 5;M5 5L19 5M5 19L19 19"/></path><path d="M12 12H12" opacity="0"><animate fill="freeze" attributeName="d" begin="0.2s" dur="0.4s" values="M12 12H12;M5 12H19"/><set fill="freeze" attributeName="opacity" begin="0.2s" to="1"></path></g></svg>
+    </button>
+    <div class="body">
+        <div class="notification">
+            <p id="notif_p"></p>
+        </div>
+        <div class="row1_box">
+            <div class="head">
+                
+                <h2>اطلاعات سایت</h3>
+            </div>
+            <br>
+            <div class="information">
+                <div class="viwe">
+                    <div class="viwe_left">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 24 24">
+                            <path fill="currentColor" d="M12 12V3h-1a10 10 0 1 0 10 10v-1Z" />
+                            <path fill="currentColor" d="M14 10V1a9 9 0 0 1 9 9Z" />
+                        </svg>
+                    </div>
+                    <div class="viwe_right">
+                        <h2>--</h2>
+                        <p>بازدید جدید</p>
+                    </div>
+                </div>
+                <div class="viwe2">
+                    <div class="viwe_left">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M11.5 2a5.5 5.5 0 1 0 0 11a5.5 5.5 0 0 0 0-11M23 19h-4v4h-2v-4h-4v-2h4v-4h2v4h4zm-10.124-5a6.47 6.47 0 0 0-1.376 4c0 1.509.514 2.897 1.376 4H2v-2a6 6 0 0 1 6-6z" />
+                        </svg>
+                    </div>
+                    <div class="viwe_right">
+                        <h2 id="user_n">--</h2>
+                        <p>کاربران ثبت شده</p>
+                    </div>
+                </div>
+                <div class="viwe3">
+                    <div class="viwe_left">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M20 13.75a.75.75 0 0 0-.75-.75h-3a.75.75 0 0 0-.75.75v6.75H14V4.25c0-.728-.002-1.2-.048-1.546c-.044-.325-.115-.427-.172-.484s-.159-.128-.484-.172C12.949 2.002 12.478 2 11.75 2s-1.2.002-1.546.048c-.325.044-.427.115-.484.172s-.128.159-.172.484c-.046.347-.048.818-.048 1.546V20.5H8V8.75A.75.75 0 0 0 7.25 8h-3a.75.75 0 0 0-.75.75V20.5H1.75a.75.75 0 0 0 0 1.5h20a.75.75 0 0 0 0-1.5H20z" />
+                        </svg>
+                    </div>
+                    <div class="viwe_right">
+                        <h2 id="order_n">--</h2>
+                        <p>سفارشات دریافتی</p>
+                    </div>
+                </div>
+                <div class="viwe4">
+                    <div class="viwe_left">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 56 56">
+                            <path fill="currentColor"
+                                d="M.953 6.719c0 .96.797 1.781 1.735 1.781h7.921l3.75 25.734c.493 3.328 2.25 5.414 5.649 5.414H47.36c.913 0 1.71-.75 1.71-1.757c0-1.008-.797-1.758-1.71-1.758H20.406c-1.336 0-2.156-.938-2.367-2.367l-.375-2.461h29.742c3.422 0 5.18-2.11 5.672-5.461l1.875-12.399a7 7 0 0 0 .094-.89c0-1.125-.844-1.899-2.133-1.899h-38.25l-.469-2.976c-.234-1.805-.89-2.72-3.28-2.72H2.687c-.937 0-1.734.822-1.734 1.76M18.04 47.242c0 2.133 1.688 3.797 3.82 3.797a3.766 3.766 0 0 0 3.797-3.797a3.78 3.78 0 0 0-3.797-3.797c-2.132 0-3.82 1.688-3.82 3.797m21.914 0c0 2.133 1.711 3.797 3.82 3.797c2.133 0 3.82-1.664 3.82-3.797c0-2.11-1.687-3.797-3.82-3.797c-2.109 0-3.82 1.688-3.82 3.797" />
+                        </svg>
+                    </div>
+                    <div class="viwe_right">
+                        <h2 id="no_seen">--</h2>
+                        <p>بررسی نشده</p>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <div class="information2">
+                <div class="viwe5">
+                    <div class="viwe_left">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 2048 2048">
+                            <path fill="currentColor"
+                                d="m1344 2l704 352v785l-128-64V497l-512 256v258l-128 64V753L768 497v227l-128-64V354zm0 640l177-89l-463-265l-211 106zm315-157l182-91l-497-249l-149 75zm-507 654l-128 64v-1l-384 192v455l384-193v144l-448 224L0 1735v-676l576-288l576 288zm-640 710v-455l-384-192v454zm64-566l369-184l-369-185l-369 185zm576-1l448-224l448 224v527l-448 224l-448-224zm384 576v-305l-256-128v305zm384-128v-305l-256 128v305zm-320-288l241-121l-241-120l-241 120z" />
+                        </svg>
+                    </div>
+                    <div class="viwe_right">
+                        <h2 id="n_order">--</h2>
+                        <p>تعداد محصولات</p>
+                    </div>
+                </div>
+                <div class="viwe6">
+                    <div class="viwe_left">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="m20.749 12l1.104-1.908a1 1 0 0 0-.365-1.366l-1.91-1.104v-2.2a1 1 0 0 0-1-1h-2.199l-1.103-1.909a1 1 0 0 0-.607-.466a1 1 0 0 0-.759.1L12 3.251l-1.91-1.105a1 1 0 0 0-1.366.366L7.62 4.422H5.421a1 1 0 0 0-1 1v2.199l-1.91 1.104a1 1 0 0 0-.365 1.367L3.25 12l-1.104 1.908a1.004 1.004 0 0 0 .364 1.367l1.91 1.104v2.199a1 1 0 0 0 1 1h2.2l1.104 1.91a1.01 1.01 0 0 0 .866.5c.174 0 .347-.046.501-.135l1.908-1.104l1.91 1.104a1 1 0 0 0 1.366-.365l1.103-1.91h2.199a1 1 0 0 0 1-1v-2.199l1.91-1.104a1 1 0 0 0 .365-1.367zM9.499 6.99a1.5 1.5 0 1 1-.001 3.001a1.5 1.5 0 0 1 .001-3.001m.3 9.6l-1.6-1.199l6-8l1.6 1.199zm4.7.4a1.5 1.5 0 1 1 .001-3.001a1.5 1.5 0 0 1-.001 3.001" />
+                        </svg>
+                    </div>
+                    <div class="viwe_right">
+                        <h2 id="tk_code">--</h2>
+                        <p>تعداد کد تخفیف</p>
+                    </div>
+                </div>
+                <div class="viwe7">
+                    <div class="viwe_left">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M12.884 2.532c-.346-.654-1.422-.654-1.768 0l-9 17A1 1 0 0 0 3 21h18a.998.998 0 0 0 .883-1.467zM13 18h-2v-2h2zm-2-4V9h2l.001 5z" />
+                        </svg>
+                    </div>
+                    <div class="viwe_right">
+                        <h2 id="dontok_order">--</h2>
+                        <p>سفارشات ردشده</p>
+                    </div>
+                </div>
+                <div class="viwe8">
+                    <div class="viwe_left">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 56 56">
+                            <path fill="currentColor"
+                                d="M.953 6.719c0 .96.797 1.781 1.735 1.781h7.921l3.75 25.734c.493 3.328 2.25 5.414 5.649 5.414H47.36c.913 0 1.71-.75 1.71-1.757c0-1.008-.797-1.758-1.71-1.758H20.406c-1.336 0-2.156-.938-2.367-2.367l-.375-2.461h29.742c3.422 0 5.18-2.11 5.672-5.461l1.875-12.399a7 7 0 0 0 .094-.89c0-1.125-.844-1.899-2.133-1.899h-38.25l-.469-2.976c-.234-1.805-.89-2.72-3.28-2.72H2.687c-.937 0-1.734.822-1.734 1.76M18.04 47.242c0 2.133 1.688 3.797 3.82 3.797a3.766 3.766 0 0 0 3.797-3.797a3.78 3.78 0 0 0-3.797-3.797c-2.132 0-3.82 1.688-3.82 3.797m21.914 0c0 2.133 1.711 3.797 3.82 3.797c2.133 0 3.82-1.664 3.82-3.797c0-2.11-1.687-3.797-3.82-3.797c-2.109 0-3.82 1.688-3.82 3.797" />
+                        </svg>
+                    </div>
+                    <div class="viwe_right">
+                        <h2 id="accept_order">--</h2>
+                        <p>سفارشات قبول شده</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row2_box">
+            <div class="head">
+                <h2>محصولات سایت</h3>
+            </div>
+            <br>
+            <div class="cards_order">
+                <div class="card_order1"></div>
+                <div class="card_order2"></div>
+            </div>
+        </div>
+
+        <div class="row3_box">
+            <div class="head">
+                <h2>کاربران سایت</h3>
+            </div>
+            <br>
+            <div class="user_head">
+                <p> حذف کاربر</p>
+                <p> تلفن</p>
+                <p>رمز عبور</p>
+                <p>نام</p>
+            </div>
+            <hr style="width: 90%;">
+            <div class="users_card"></div>
+        </div>
+
+        <div class="row4_box">
+            <div class="head">
+                <h2>سفارشات</h3>
+            </div>
+            <div class="order_boxes">
+                <div class="order_box_review">
+                    <div class="order_box_1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M12,1A11,11,0,1,0,23,12,11,11,0,0,0,12,1Zm0,20a9,9,0,1,1,9-9A9,9,0,0,1,12,21Z" />
+                            <rect width="2" height="7" x="11" y="6" fill="currentColor" rx="1">
+                                <animateTransform attributeName="transform" dur="9s" repeatCount="indefinite"
+                                    type="rotate" values="0 12 12;360 12 12" />
+                            </rect>
+                            <rect width="2" height="9" x="11" y="11" fill="currentColor" rx="1">
+                                <animateTransform attributeName="transform" dur="0.75s" repeatCount="indefinite"
+                                    type="rotate" values="0 12 12;360 12 12" />
+                            </rect>
+                        </svg>
+                        <h4>سفارشات درحال بررسی</h4>
+                    </div>
+                    <div class="order_box_1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24">
+                            <rect width="2.8" height="12" x="1" y="6" fill="currentColor">
+                                <animate id="SVGLQdHQe4p" attributeName="y" begin="0;SVGg3vsIeGm.end-0.1s"
+                                    calcMode="spline" dur="0.6s" keySplines=".36,.61,.3,.98;.36,.61,.3,.98"
+                                    values="6;1;6" />
+                                <animate attributeName="height" begin="0;SVGg3vsIeGm.end-0.1s" calcMode="spline"
+                                    dur="0.6s" keySplines=".36,.61,.3,.98;.36,.61,.3,.98" values="12;22;12" />
+                            </rect>
+                            <rect width="2.8" height="12" x="5.8" y="6" fill="currentColor">
+                                <animate attributeName="y" begin="SVGLQdHQe4p.begin+0.1s" calcMode="spline" dur="0.6s"
+                                    keySplines=".36,.61,.3,.98;.36,.61,.3,.98" values="6;1;6" />
+                                <animate attributeName="height" begin="SVGLQdHQe4p.begin+0.1s" calcMode="spline"
+                                    dur="0.6s" keySplines=".36,.61,.3,.98;.36,.61,.3,.98" values="12;22;12" />
+                            </rect>
+                            <rect width="2.8" height="12" x="10.6" y="6" fill="currentColor">
+                                <animate attributeName="y" begin="SVGLQdHQe4p.begin+0.2s" calcMode="spline" dur="0.6s"
+                                    keySplines=".36,.61,.3,.98;.36,.61,.3,.98" values="6;1;6" />
+                                <animate attributeName="height" begin="SVGLQdHQe4p.begin+0.2s" calcMode="spline"
+                                    dur="0.6s" keySplines=".36,.61,.3,.98;.36,.61,.3,.98" values="12;22;12" />
+                            </rect>
+                            <rect width="2.8" height="12" x="15.4" y="6" fill="currentColor">
+                                <animate attributeName="y" begin="SVGLQdHQe4p.begin+0.3s" calcMode="spline" dur="0.6s"
+                                    keySplines=".36,.61,.3,.98;.36,.61,.3,.98" values="6;1;6" />
+                                <animate attributeName="height" begin="SVGLQdHQe4p.begin+0.3s" calcMode="spline"
+                                    dur="0.6s" keySplines=".36,.61,.3,.98;.36,.61,.3,.98" values="12;22;12" />
+                            </rect>
+                            <rect width="2.8" height="12" x="20.2" y="6" fill="currentColor">
+                                <animate id="SVGg3vsIeGm" attributeName="y" begin="SVGLQdHQe4p.begin+0.4s"
+                                    calcMode="spline" dur="0.6s" keySplines=".36,.61,.3,.98;.36,.61,.3,.98"
+                                    values="6;1;6" />
+                                <animate attributeName="height" begin="SVGLQdHQe4p.begin+0.4s" calcMode="spline"
+                                    dur="0.6s" keySplines=".36,.61,.3,.98;.36,.61,.3,.98" values="12;22;12" />
+                            </rect>
+                        </svg>
+                        <h2>برای مشاهده ی سفارشات درحال بررسی کلیک کنید</h2>
+                    </div>
+                    <button id="but1_review">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1200 1200">
+                            <path fill="currentColor"
+                                d="m1004.237 99.152l-611.44 611.441l-198.305-198.305L0 706.779l198.305 198.306l195.762 195.763L588.56 906.355L1200 294.916z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="accept_order_box">
+                    <div class="order_box_1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+                            <path fill="currentColor"
+                                d="M16 32C7.163 32 0 24.837 0 16S7.163 0 16 0s16 7.163 16 16s-7.163 16-16 16m11.986-17.331c-.51-.109-1.016-.251-1.532-.365c-.476-.112-.949-.248-1.428-.351c-.136-.03-.273-.086-.417-.075c-.098.025-.176.097-.262.15L19.64 16.98c-.091.062-.18.123-.284.16c.056-.215.162-.41.243-.613l.72-1.732c.235-.546.455-1.1.694-1.646c.022-.055.05-.114.034-.172c-.307-.092-.624-.153-.933-.234c-.596-.145-1.192-.298-1.788-.44c-.12-.028-.236-.078-.359-.086a.2.2 0 0 0-.056.072l-3.533 8.47a.5.5 0 0 0-.036.161c.195.067.401.1.599.153c.701.17 1.4.346 2.099.518c.13.03.259.084.395.084c.076-.1.106-.226.156-.34c.346-.816.68-1.637 1.028-2.453c.058-.136.1-.278.172-.404c.123-.016.237.037.354.062c.818.203 1.64.398 2.456.607c.222.06.473.142.598.356c.1.15.059.342-.011.496l-.927 2.221c-.047.123-.125.24-.131.376c.217.073.443.109.663.17c.676.17 1.356.334 2.032.501c.134.03.265.081.401.084a.6.6 0 0 0 .08-.14c.416-1.005.836-2.004 1.254-3.006c.1-.251.211-.499.264-.763a1.4 1.4 0 0 0-.122-1.053c-.184-.317-.518-.506-.844-.651c-.353-.162-.738-.237-1.11-.337a.2.2 0 0 1 .06-.075c1.393-.866 2.79-1.724 4.177-2.592v-.064zM16.882 12.97a1.18 1.18 0 0 0-.534-.905c-.273-.197-.59-.314-.902-.428a17 17 0 0 0-1.415-.396c-1.035-.25-2.068-.512-3.104-.763a19 19 0 0 0-2.247-.47c-.245-.006-.49-.017-.735.005a2 2 0 0 0-.916.382a2.4 2.4 0 0 0-.56.688c-.167.283-.28.593-.412.893l-1.629 3.915c-.178.406-.342.827-.395 1.27c-.024.24.032.483.159.69c.164.25.393.451.662.582c.624.306 1.3.479 1.972.64c1.01.254 2.027.499 3.037.752c.744.178 1.484.384 2.244.479c.44.07.892.038 1.317-.095c.34-.13.632-.358.841-.654c.295-.398.462-.869.654-1.32c.53-1.278 1.067-2.553 1.599-3.83c.197-.452.39-.93.364-1.435m-3.62.891c.02-.147-.085-.273-.208-.337c-.25-.136-.535-.186-.807-.256q-1.082-.27-2.17-.534a1.44 1.44 0 0 0-.634-.04c-.245.07-.368.318-.451.535c-.41.975-.81 1.952-1.222 2.924c-.045.114-.09.228-.1.35c0 .14.097.262.216.32c.179.092.374.143.563.193l2.255.554c.262.061.537.128.805.07c.225-.073.34-.304.423-.507l1.105-2.651c.087-.2.198-.398.226-.62z" />
+                        </svg>
+                        <h4>سفارشات تایید شده</h4>
+                    </div>
+                    <div class="order_box_1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M6.005 8.92L7.42 7.508l3.336 3.336l5.835-5.836l1.415 1.415l-7.25 7.248Z" />
+                            <path fill="currentColor"
+                                d="M21 2H3a2.006 2.006 0 0 0-2 2l.004 12.004A2 2 0 0 0 3 18h7v2l-1.996.004L8 22h8l.004-1.996L14 20v-2h7a2.006 2.006 0 0 0 2-2V4a2.006 2.006 0 0 0-2-2m0 14H3V4h18Z" />
+                        </svg>
+                        <h2>برای مشاهده ی سفارشات تایید شده کلیک کنید</h2>
+                    </div>
+                    <button id="but2_review">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1200 1200">
+                            <path fill="currentColor"
+                                d="m1004.237 99.152l-611.44 611.441l-198.305-198.305L0 706.779l198.305 198.306l195.762 195.763L588.56 906.355L1200 294.916z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="dontaccept_order_box">
+                    <div class="order_box_1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M15.18 10.94c.2-.44.32-.92.32-1.44C15.5 7.57 13.93 6 12 6c-.52 0-1 .12-1.44.32z" />
+                            <path fill="currentColor"
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2M4 12c0-1.85.63-3.55 1.69-4.9l2.86 2.86a3.47 3.47 0 0 0 2.99 2.99l2.2 2.2Q12.885 15 12 15c-2.32 0-4.45.8-6.14 2.12A7.96 7.96 0 0 1 4 12m8 8c-1.74 0-3.34-.56-4.65-1.5C8.66 17.56 10.26 17 12 17s3.34.56 4.65 1.5c-1.31.94-2.91 1.5-4.65 1.5m6.31-3.1L7.1 5.69A7.9 7.9 0 0 1 12 4c4.42 0 8 3.58 8 8c0 1.85-.63 3.54-1.69 4.9" />
+                        </svg>
+                        <h4>سفارشات رد شده</h4>
+                    </div>
+                    <div class="order_box_1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="78" height="78" viewBox="0 0 48 48">
+                            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="1">
+                                <path
+                                    d="M16.32 32.733L9.217 21.61v11.125H4.5V15.267h5.766l7.041 11.077V15.266h4.715v17.467zm23.152.019c2.438-1.49 4.028-5.005 4.028-8.904c0-3.635-1.384-6.96-3.58-8.6H28.196c-2.196 1.64-3.58 4.965-3.58 8.6c0 3.9 1.59 7.414 4.028 8.904z" />
+                                <path
+                                    d="M34.058 29.774c2.512 0 4.105-1.633 4.105-5.774s-1.593-5.774-4.105-5.774s-4.106 1.633-4.106 5.774s1.594 5.774 4.106 5.774" />
+                            </g>
+                        </svg>
+                        <h2>برای مشاهده ی سفارشات رد شده کلیک کنید</h2>
+                    </div>
+                    <button id="but3_review">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1200 1200">
+                            <path fill="currentColor"
+                                d="m1004.237 99.152l-611.44 611.441l-198.305-198.305L0 706.779l198.305 198.306l195.762 195.763L588.56 906.355L1200 294.916z" />
+                        </svg>
+                    </button>
+                </div>
+                <br>
+            </div>
+            <div class="review_box">
+                <button class="back"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 48 48">
+                        <path fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-linejoin="round"
+                            stroke-width="4"
+                            d="M44 40.836q-7.34-8.96-13.036-10.168t-10.846-.365V41L4 23.545L20.118 7v10.167q9.523.075 16.192 6.833q6.668 6.758 7.69 16.836Z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </button>
+            </div>
+            <div class="review_box_un">
+                <button class="back3"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                        viewBox="0 0 48 48">
+                        <path fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-linejoin="round"
+                            stroke-width="4"
+                            d="M44 40.836q-7.34-8.96-13.036-10.168t-10.846-.365V41L4 23.545L20.118 7v10.167q9.523.075 16.192 6.833q6.668 6.758 7.69 16.836Z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </button>
+            </div>
+            <div class="review_box_ac">
+                <button class="back2"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                        viewBox="0 0 48 48">
+                        <path fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-linejoin="round"
+                            stroke-width="4"
+                            d="M44 40.836q-7.34-8.96-13.036-10.168t-10.846-.365V41L4 23.545L20.118 7v10.167q9.523.075 16.192 6.833q6.668 6.758 7.69 16.836Z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="row5_box">
+            <div class="head">
+                <h2>کد های تخفیف</h3>
+            </div>
+            <div class="tk_codes_parent">
+                <div class="create_offer_code">
+                    <div class="offer_sp">
+                        <button id="random_btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 512 512"><path fill="currentColor" d="M255.76 44.764c-6.176 0-12.353 1.384-17.137 4.152L85.87 137.276c-9.57 5.536-9.57 14.29 0 19.826l152.753 88.36c9.57 5.536 24.703 5.536 34.272 0l152.753-88.36c9.57-5.535 9.57-14.29 0-19.825l-152.753-88.36c-4.785-2.77-10.96-4.153-17.135-4.153m-.824 53.11q13.52.146 24.31 6.192q7.38 4.136 9.666 9.438q2.21 5.261.26 13.865l-1.6 5.706q-1.59 6.125-.66 8.81q.854 2.645 4.242 4.544l3.39 1.898l-33.235 18.62l-3.693-2.067q-6.176-3.459-7.883-7.82q-1.782-4.402.594-14.005l1.524-5.748q1.33-5.135.26-8.418q-.98-3.336-4.444-5.277q-5.273-2.954-12.63-2.123q-7.433.79-15.35 5.225q-7.457 4.178-13.55 10.46q-6.167 6.243-10.587 14.288L171.9 138.21q7.977-8.01 15.676-14.013q7.7-6 16.262-10.8q22.464-12.586 41.78-14.967a69 69 0 0 1 9.32-.557zm50.757 56.7l26.815 15.024l-33.235 18.62l-26.816-15.023l33.236-18.62zM75.67 173.84c-5.753-.155-9.664 4.336-9.664 12.28v157.696c0 11.052 7.57 24.163 17.14 29.69l146.93 84.848c9.57 5.526 17.14 1.156 17.14-9.895V290.76c0-11.052-7.57-24.16-17.14-29.688l-146.93-84.847c-2.69-1.555-5.225-2.327-7.476-2.387zm360.773.002c-2.25.06-4.783.83-7.474 2.385l-146.935 84.847c-9.57 5.527-17.14 18.638-17.14 29.69v157.7c0 11.05 7.57 15.418 17.14 9.89L428.97 373.51c9.57-5.527 17.137-18.636 17.137-29.688v-157.7c0-7.942-3.91-12.432-9.664-12.278zm-321.545 63.752q9.83 2.05 17.954 5.013a99.6 99.6 0 0 1 15.68 7.325q19.82 11.445 30.218 26.082q10.398 14.55 10.398 31.04q0 8.46-3.168 13.364q-3.169 4.818-10.804 8.094l-5.2 1.92q-5.524 2.163-7.23 4.46q-1.705 2.207-1.705 6.092v3.885l-29.325-16.933v-4.23q-.001-7.08 2.68-10.97q2.681-3.977 11.292-7.467l5.2-2.006q4.63-1.815 6.742-4.567q2.191-2.704 2.192-6.676q0-6.041-3.9-11.66q-3.899-5.705-10.885-9.74q-6.58-3.798-14.217-5.272q-7.636-1.56-15.922-.645v-27.11zm269.54 8.607q2.282 0 4.232.493q10.398 2.543 10.398 19.034q0 8.46-3.168 17.023q-3.168 8.476-10.804 20.568l-5.2 7.924q-5.524 8.542-7.23 12.807q-1.705 4.178-1.705 8.063v3.885l-29.325 16.932v-4.23q0-7.08 2.68-14.067q2.683-7.073 11.292-20.504l5.2-8.01q4.63-7.164 6.742-12.354q2.191-5.238 2.192-9.21q0-6.042-3.898-7.158q-3.9-1.201-10.887 2.83q-6.58 3.801-14.215 11.145q-7.635 7.259-15.922 17.74v-27.11q9.83-9.3 17.95-15.718q8.126-6.417 15.68-10.777q16.106-9.3 25.99-9.307zm-252.723 94.515l29.326 16.93v30.736l-29.325-16.93v-30.735zm239.246 8.06v30.735l-29.325 16.93v-30.733l29.326-16.932z"/></svg>
+                        </button>
+                        <span id="code_off">کد تخفیف</span>
+                    </div>
+                    <div class="price_box">
+                        <input id="offer_inp_inp" type="text" placeholder="مقدار تخفیف را وارد کنید">
+                        <span>تومان</span>
+                    </div>
+                    
+                    <button id="sub_mit">افزودن</button>
+                </div>
+                <div class="tk_codes">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="menu">
+        <div class="rf1"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+                <path fill="currentColor"
+                    d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12c5.16-1.26 9-6.45 9-12V5Zm0 3.9a3 3 0 1 1-3 3a3 3 0 0 1 3-3m0 7.9c2 0 6 1.09 6 3.08a7.2 7.2 0 0 1-12 0c0-1.99 4-3.08 6-3.08" />
+            </svg>
+            <span>پنل مدیریت</span>
+            <svg id="close" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="currentColor" d="m12.12 10l3.53 3.53l-2.12 2.12L10 12.12l-3.54 3.54l-2.12-2.12L7.88 10L4.34 6.46l2.12-2.12L10 7.88l3.54-3.53l2.12 2.12z"/></svg>
+        </div>
+        <hr>
+        <div class="admin_info">
+            
+            <p>پوریا رعیتی</p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 16 16">
+                <path fill="currentColor" d="M11 7c0 1.66-1.34 3-3 3S5 8.66 5 7s1.34-3 3-3s3 1.34 3 3" />
+                <path fill="currentColor" fill-rule="evenodd"
+                    d="M16 8c0 4.42-3.58 8-8 8s-8-3.58-8-8s3.58-8 8-8s8 3.58 8 8M4 13.75C4.16 13.484 5.71 11 7.99 11c2.27 0 3.83 2.49 3.99 2.75A6.98 6.98 0 0 0 14.99 8c0-3.87-3.13-7-7-7s-7 3.13-7 7c0 2.38 1.19 4.49 3.01 5.75"
+                    clip-rule="evenodd" />
+            </svg>
+        </div>
+        <hr>
+        <div id="row1" class="radifs">
+            <p>اطلاعات سایت</p><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <path fill="currentColor" fill-rule="evenodd"
+                    d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11s11-4.925 11-11S18.075 1 12 1m-.5 5a1 1 0 1 0 0 2h.5a1 1 0 1 0 0-2zM10 10a1 1 0 1 0 0 2h1v3h-1a1 1 0 1 0 0 2h4a1 1 0 1 0 0-2h-1v-4a1 1 0 0 0-1-1z"
+                    clip-rule="evenodd" />
+            </svg>
+        </div>
+        <div id="row2" class="radifs">
+            <p>محصولات سایت</p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 48 48">
+                <defs>
+                    <mask id="SVGb9GG3dpr">
+                        <g fill="none" stroke-linejoin="round" stroke-width="4">
+                            <rect width="30" height="36" x="9" y="8" fill="#fff" stroke="#fff" rx="2" />
+                            <path stroke="#fff" stroke-linecap="round" d="M18 4v6m12-6v6" />
+                            <path stroke="#000" stroke-linecap="round" d="M16 19h16m-16 8h12m-12 8h8" />
+                        </g>
+                    </mask>
+                </defs>
+                <path fill="currentColor" d="M0 0h48v48H0z" mask="url(#SVGb9GG3dpr)" />
+            </svg>
+        </div>
+        <div id="row3" class="radifs">
+            <p>کاربران سایت</p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <path fill="currentColor"
+                    d="M6.5 7.5a5.5 5.5 0 1 1 11 0a5.5 5.5 0 0 1-11 0M3 19a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v3H3z" />
+            </svg>
+        </div>
+        <div id="row4" class="radifs">
+            <p>سفارشات</p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <path fill="currentColor"
+                    d="m17.578 4.432l-2-1.05C13.822 2.461 12.944 2 12 2s-1.822.46-3.578 1.382l-.321.169l8.923 5.099l4.016-2.01c-.646-.732-1.688-1.279-3.462-2.21m4.17 3.534l-3.998 2V13a.75.75 0 0 1-1.5 0v-2.286l-3.5 1.75v9.44c.718-.179 1.535-.607 2.828-1.286l2-1.05c2.151-1.129 3.227-1.693 3.825-2.708c.597-1.014.597-2.277.597-4.8v-.117c0-1.893 0-3.076-.252-3.978M11.25 21.904v-9.44l-8.998-4.5C2 8.866 2 10.05 2 11.941v.117c0 2.525 0 3.788.597 4.802c.598 1.015 1.674 1.58 3.825 2.709l2 1.049c1.293.679 2.11 1.107 2.828 1.286M2.96 6.641l9.04 4.52l3.411-1.705l-8.886-5.078l-.103.054c-1.773.93-2.816 1.477-3.462 2.21" />
+            </svg>
+        </div>
+        <div id="row5" class="radifs">
+            <p>کد های تخفیف</p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <path fill="currentColor"
+                    d="m20.749 12l1.104-1.908a1 1 0 0 0-.365-1.366l-1.91-1.104v-2.2a1 1 0 0 0-1-1h-2.199l-1.103-1.909a1 1 0 0 0-.607-.466a1 1 0 0 0-.759.1L12 3.251l-1.91-1.105a1 1 0 0 0-1.366.366L7.62 4.422H5.421a1 1 0 0 0-1 1v2.199l-1.91 1.104a1 1 0 0 0-.365 1.367L3.25 12l-1.104 1.908a1.004 1.004 0 0 0 .364 1.367l1.91 1.104v2.199a1 1 0 0 0 1 1h2.2l1.104 1.91a1.01 1.01 0 0 0 .866.5c.174 0 .347-.046.501-.135l1.908-1.104l1.91 1.104a1 1 0 0 0 1.366-.365l1.103-1.91h2.199a1 1 0 0 0 1-1v-2.199l1.91-1.104a1 1 0 0 0 .365-1.367zM9.499 6.99a1.5 1.5 0 1 1-.001 3.001a1.5 1.5 0 0 1 .001-3.001m.3 9.6l-1.6-1.199l6-8l1.6 1.199zm4.7.4a1.5 1.5 0 1 1 .001-3.001a1.5 1.5 0 0 1-.001 3.001" />
+            </svg>
+        </div>
+
+    </div>
+    <script src="admin_js/admin.js"></script>
+</body>
+
+</html>
