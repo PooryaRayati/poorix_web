@@ -10,6 +10,9 @@
 </head>
 
 <body>
+    <div class="notification">
+		<p id="notif_p"></p>
+	</div>
     <div class="support_head">
         <div class="left_box">
             <a href="../index.html">
@@ -38,28 +41,32 @@
             <p class="message">اطلاعات خود را وارد کرده و آن را ثبت کنید</p>
             <div class="flex">
                 <label>
-                    <input required="" placeholder="" type="text" class="input">
+                    <input required="" placeholder="" type="text" class="input" id="last_name">
                     <span>نام خانوادگی</span>
                 </label>
 
                 <label>
-                    <input required="" placeholder="" type="text" class="input">
+                    <input required="" placeholder="" type="text" class="input" id="first_name">
                     <span>نام</span>
                 </label>
             </div>
 
             <label>
-                <input required="" placeholder="" type="email" class="input">
+                <input required="" placeholder="" type="number" class="input" id="phone_num">
                 <span>شماره تلفن</span>
             </label>
 
             <label>
-                <input required="" placeholder="" type="text" class="input">
+                <input required="" placeholder="" type="text" class="input" id="cause">
                 <span>علت ارسال تیکت</span>
             </label>
 
-            <button class="submit">ثــبــت</button>
+            <div class="submit">ثــبــت</div>
         </form>
+        <div class="login_warning">
+            <a href="./taeed.html"><button>وارد شوید</button></a>
+            <a href="./sign_up.html"><button>حساب ندارید? | ایجاد حساب</button></a>
+        </div>
         <div class="body_right">
             <div class="message_up">
                 
@@ -78,12 +85,12 @@
             <div class="bg_admess2">
                 <div class="user_message">
                     <div class="cube2"></div>
-                    <p></p>
+                    <p id="user_p"></p>
                 </div>
             </div>
         </div>
     </div>
     <br>
 </body>
-
+<script src="../js/support.js"></script>
 </html>
