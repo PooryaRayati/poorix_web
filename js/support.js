@@ -31,7 +31,7 @@ function recive(){
     }
 }
 
-setTimeout(recive , 1000)
+setTimeout(recive , 1500)
 
 
 const user = localStorage.getItem("user_token")
@@ -97,7 +97,8 @@ submit.addEventListener("click", function () {
                 name: first_name.value,
                 last_name: last_name.value,
                 phone: phone_num.value,
-                discription: cause.value
+                discription: cause.value,
+                Admin_Answer: "❌"
             }),
         })
         user_message.style.display = "flex"

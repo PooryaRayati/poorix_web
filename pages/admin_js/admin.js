@@ -27,12 +27,14 @@ const random_btn = document.querySelector("#random_btn")
 const code_off = document.querySelector("#code_off")
 const sub_mit = document.querySelector("#sub_mit")
 const menu_but = document.querySelector("#menu_but")
+const support_carousel = document.querySelector(".support_box")
 
 const row1 = document.querySelector("#row1")
 const row2 = document.querySelector("#row2")
 const row3 = document.querySelector("#row3")
 const row4 = document.querySelector("#row4")
 const row5 = document.querySelector("#row5")
+const row6 = document.querySelector("#row6")
 
 
 const row1_box = document.querySelector(".row1_box")
@@ -40,6 +42,7 @@ const row2_box = document.querySelector(".row2_box")
 const row3_box = document.querySelector(".row3_box")
 const row4_box = document.querySelector(".row4_box")
 const row5_box = document.querySelector(".row5_box")
+const row6_box = document.querySelector(".row6_box")
 
 const menu = document.querySelector(".menu")
 const close = document.querySelector("#close")
@@ -47,17 +50,17 @@ const close = document.querySelector("#close")
 
 
 
-menu_but.addEventListener("click",function(){
-    if (menu.style.display === "block"){
+menu_but.addEventListener("click", function () {
+    if (menu.style.display === "block") {
         menu.style.display = "none"
     }
-    else{
+    else {
         menu.style.display = "block"
     }
 })
 
 
-close.addEventListener("click",function(){
+close.addEventListener("click", function () {
     menu.style.display = "none"
 })
 
@@ -68,6 +71,7 @@ let all_user_data = []
 let all_order = []
 let all_products = []
 let all_offer_data_call = []
+let all_ticket = []
 
 function offer() {
     fetch("https://68ed2ee7eff9ad3b1404d776.mockapi.io/api/v1/offer", {
@@ -106,6 +110,11 @@ function offer() {
         .then((res) => res.json())
         .then((data) => all_offer_data_call = data);
 
+    fetch("https://68b33375c28940c9e69e683e.mockapi.io/api_poorix/v1/ticket", {
+        method: "GET",
+    })
+        .then((res) => res.json())
+        .then((data) => all_ticket = data);
 
 
     notif_p.textContent = `   خوش اومدی  ${admin}`
@@ -741,11 +750,105 @@ function get_users() {
             fetch(`https://68ed2ee7eff9ad3b1404d776.mockapi.io/api/v1/offer/${ID_offer}`, {
                 method: "DELETE",
             })
+
         })
     }
 }
 
 
+
+function get_ticket() {
+    const support_carousel = document.querySelector(".owl-item")
+    for (tickets in all_ticket) {
+        if (all_ticket[tickets].Admin_Answer === "❌") {
+            
+            const tiket_box = document.createElement("div")
+            tiket_box.setAttribute("class", "support_answerbox")
+            const name_family_box = document.createElement("div")
+            name_family_box.style.display = "flex"
+            name_family_box.setAttribute("class", "name_family_box")
+            const name_box = document.createElement("p")
+            const ricived_name = document.createElement("b")
+            name_box.textContent = " نام :"
+            ricived_name.textContent = all_ticket[tickets].name
+            ricived_name.style.marginLeft = "20px"
+            ricived_name.style.color = "rgba(0, 18, 175, 1)"
+            const family_box = document.createElement("p")
+            const ricived_family = document.createElement("b")
+            ricived_family.textContent = all_ticket[tickets].last_name
+            ricived_family.style.color = "rgba(0, 18, 175, 1)"
+            family_box.textContent = " نام خانوادگی :"
+
+            const phone_box = document.createElement("div")
+            phone_box.setAttribute("class", "name_family_box")
+            const phone_p = document.createElement("p")
+            const ricived_phone = document.createElement("b")
+            ricived_phone.textContent = all_ticket[tickets].phone
+            ricived_phone.style.color = "rgba(0, 18, 175, 1)"
+            phone_box.textContent = " شماره تلفن :"
+
+            const discription_box = document.createElement("div")
+            discription_box.setAttribute("class", "name_family_box")
+            const discription = document.createElement("p")
+            const ricived_discript = document.createElement("b")
+            ricived_discript.textContent = all_ticket[tickets].discription
+            ricived_discript.style.color = "rgba(51, 51, 51, 1)"
+            discription.textContent = "توضیحات :"
+
+            const admin_answer = document.createElement("input")
+            admin_answer.style.width = "100%"
+            admin_answer.style.backgroundColor = "rgba(245, 245, 245, 1)"
+
+            const buttons_box = document.createElement("div")
+            const send_answer = document.createElement("button")
+            send_answer.textContent = "✔"
+            send_answer.style.backgroundColor = "rgba(94, 133, 33, 1)"
+            send_answer.style.width = "100px"
+            send_answer.style.padding = "7px"
+            send_answer.style.borderRadius = "8px"
+            send_answer.style.marginTop = "10px"
+            send_answer.style.color = "#ffffff"
+
+
+            discription_box.append(discription)
+            discription_box.append(ricived_discript)
+            phone_box.append(phone_p)
+            phone_box.append(ricived_phone)
+            name_family_box.append(name_box)
+            name_family_box.append(ricived_name)
+            name_family_box.append(family_box)
+            name_family_box.append(ricived_family)
+            tiket_box.append(name_family_box)
+            tiket_box.append(phone_box)
+            tiket_box.append(discription_box)
+            tiket_box.append(admin_answer)
+            tiket_box.append(send_answer)
+            support_carousel.append(tiket_box)
+
+            let tiket_id = all_ticket[tickets].id
+            send_answer.addEventListener("click", function () {
+                fetch("https://68b33375c28940c9e69e683e.mockapi.io/api_poorix/v1/ticket", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        name: all_ticket[tickets].name,
+                        last_name: all_ticket[tickets].last_name,
+                        phone: all_ticket[tickets].phone,
+                        discription: all_ticket[tickets].discription,
+                        Admin_Answer: admin_answer.value
+                    }),
+                })
+                fetch(`https://68b33375c28940c9e69e683e.mockapi.io/api_poorix/v1/ticket/${tiket_id}`, {
+                    method: "DELETE",
+                })
+                tiket_box.remove()
+            })
+        }
+    }
+}
+
+
+setTimeout(get_ticket, 2000)
 setTimeout(s, 1500)
 setTimeout(get_product, 1500)
 setTimeout(get_users, 1500)
@@ -762,12 +865,15 @@ row1.addEventListener("click", function () {
     row4.style.backgroundColor = "rgb(39, 39, 39)"
     row5.style.color = "#ffffff"
     row5.style.backgroundColor = "rgb(39, 39, 39)"
+    row6.style.color = "#ffffff"
+    row6.style.backgroundColor = "rgb(39, 39, 39)"
 
     row1_box.style.display = "block"
     row2_box.style.display = "none"
     row3_box.style.display = "none"
     row4_box.style.display = "none"
     row5_box.style.display = "none"
+    row6_box.style.display = "none"
 })
 
 row2.addEventListener("click", function () {
@@ -781,12 +887,15 @@ row2.addEventListener("click", function () {
     row4.style.backgroundColor = "rgb(39, 39, 39)"
     row5.style.color = "#ffffff"
     row5.style.backgroundColor = "rgb(39, 39, 39)"
+    row6.style.color = "#ffffff"
+    row6.style.backgroundColor = "rgb(39, 39, 39)"
 
     row1_box.style.display = "none"
     row2_box.style.display = "block"
     row3_box.style.display = "none"
     row4_box.style.display = "none"
     row5_box.style.display = "none"
+    row6_box.style.display = "none"
 })
 
 row3.addEventListener("click", function () {
@@ -800,12 +909,15 @@ row3.addEventListener("click", function () {
     row4.style.backgroundColor = "rgb(39, 39, 39)"
     row5.style.color = "#ffffff"
     row5.style.backgroundColor = "rgb(39, 39, 39)"
+    row6.style.color = "#ffffff"
+    row6.style.backgroundColor = "rgb(39, 39, 39)"
 
     row1_box.style.display = "none"
     row2_box.style.display = "none"
     row3_box.style.display = "block"
     row4_box.style.display = "none"
     row5_box.style.display = "none"
+    row6_box.style.display = "none"
 })
 
 row4.addEventListener("click", function () {
@@ -819,12 +931,15 @@ row4.addEventListener("click", function () {
     row2.style.backgroundColor = "rgb(39, 39, 39)"
     row5.style.color = "#ffffff"
     row5.style.backgroundColor = "rgb(39, 39, 39)"
+    row6.style.color = "#ffffff"
+    row6.style.backgroundColor = "rgb(39, 39, 39)"
 
     row1_box.style.display = "none"
     row2_box.style.display = "none"
     row3_box.style.display = "none"
     row4_box.style.display = "block"
     row5_box.style.display = "none"
+    row6_box.style.display = "none"
 
 })
 
@@ -839,15 +954,40 @@ row5.addEventListener("click", function () {
     row4.style.backgroundColor = "rgb(39, 39, 39)"
     row2.style.color = "#ffffff"
     row2.style.backgroundColor = "rgb(39, 39, 39)"
+    row6.style.color = "#ffffff"
+    row6.style.backgroundColor = "rgb(39, 39, 39)"
 
     row1_box.style.display = "none"
     row2_box.style.display = "none"
     row3_box.style.display = "none"
     row4_box.style.display = "none"
     row5_box.style.display = "block"
+    row6_box.style.display = "none"
 
 })
 
+row6.addEventListener("click", function () {
+    row1.style.color = "#ffffff"
+    row1.style.backgroundColor = "rgb(39, 39, 39)"
+    row3.style.color = "#ffffff"
+    row3.style.backgroundColor = "rgb(39, 39, 39)"
+    row4.style.color = "#ffffff"
+    row4.style.backgroundColor = "rgb(39, 39, 39)"
+    row2.style.color = "#ffffff"
+    row2.style.backgroundColor = "rgb(39, 39, 39)"
+    row5.style.color = "#ffffff"
+    row5.style.backgroundColor = "rgb(39, 39, 39)"
+    row6.style.color = "rgb(39, 39, 39)"
+    row6.style.backgroundColor = "aliceblue"
+
+    row1_box.style.display = "none"
+    row2_box.style.display = "none"
+    row3_box.style.display = "none"
+    row4_box.style.display = "none"
+    row5_box.style.display = "none"
+    row6_box.style.display = "block"
+
+})
 
 
 but1_review.addEventListener("click", function (event) {
