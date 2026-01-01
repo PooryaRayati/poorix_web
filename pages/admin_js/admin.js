@@ -12,6 +12,8 @@ const notification = document.querySelector(".notification")
 const notif_p = document.querySelector("#notif_p")
 const admin = "پوریا"
 const review_box = document.querySelector(".review_box")
+const num_o_order_sp = document.querySelector(".num_o_order_sp")
+const num_o_ticket_sp = document.querySelector(".num_o_ticket_sp")
 const review_box_ac = document.querySelector(".review_box_ac")
 const review_box_un = document.querySelector(".review_box_un")
 const tk_codes = document.querySelector(".tk_codes")
@@ -47,7 +49,10 @@ const row6_box = document.querySelector(".row6_box")
 const menu = document.querySelector(".menu")
 const close = document.querySelector("#close")
 
-
+let notif_order = 0
+let notif_ticket = 0
+num_o_order_sp.textContent = notif_order
+num_o_ticket_sp.textContent = notif_ticket
 
 
 menu_but.addEventListener("click", function () {
@@ -275,6 +280,7 @@ function get_users() {
     }
     for (re_data in all_order) {
         if (all_order[re_data].agree === "درحال بررسی") {
+            notif_order++
             const divs = document.createElement("div")
             divs.setAttribute("class", "divs_js")
             const div1 = document.createElement("div")
@@ -719,7 +725,7 @@ function get_users() {
 
             review_box_ac.append(divs3)
         }
-
+        num_o_order_sp.textContent = notif_order
     }
     for (hr in all_offer_data_call) {
         const svgNSo = "http://www.w3.org/2000/svg";
@@ -758,10 +764,9 @@ function get_users() {
 
 
 function get_ticket() {
-    const support_carousel = document.querySelector(".owl-item")
     for (tickets in all_ticket) {
         if (all_ticket[tickets].Admin_Answer === "❌") {
-            
+            notif_ticket++
             const tiket_box = document.createElement("div")
             tiket_box.setAttribute("class", "support_answerbox")
             const name_family_box = document.createElement("div")
@@ -827,6 +832,8 @@ function get_ticket() {
 
             let tiket_id = all_ticket[tickets].id
             send_answer.addEventListener("click", function () {
+               
+                num_o_ticket_sp.textContent = notif_ticket-1
                 fetch("https://68b33375c28940c9e69e683e.mockapi.io/api_poorix/v1/ticket", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
@@ -844,8 +851,22 @@ function get_ticket() {
                 tiket_box.remove()
             })
         }
+        num_o_ticket_sp.textContent = notif_ticket
+    }
+
+    if(all_ticket.length === 0){
+        const dont_exist = document.createElement("h2")
+        dont_exist.textContent = "هیچ تیکتی موجود نمیباشد"
+        dont_exist.style.backgroundColor = "rgba(255, 101, 101, 1)"
+        dont_exist.style.width = "50%"
+        dont_exist.style.display = "flex"
+        dont_exist.style.justifyContent = "center"
+        dont_exist.style.paddingTop = "40px"
+        dont_exist.style.paddingBottom = "40px"
+        support_carousel.append(dont_exist)
     }
 }
+
 
 
 setTimeout(get_ticket, 2000)

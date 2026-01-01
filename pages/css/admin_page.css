@@ -706,7 +706,7 @@ svg {
     align-items: end;
     flex-direction: column;
     height: 300px;
-    background-color: #ccfff8;
+    background-color: #a4fff3;
     width: 80%;
     padding-inline: 30px;
     padding-top: 10px;
@@ -725,4 +725,25 @@ svg {
     gap: 20px;
     unicode-bidi: embed;
     direction: rtl;
+}
+
+.support_box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.num_o_order{
+    background-color: red;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.num_o_order_sp,.num_o_ticket_sp{
+    font-size: 15px;
 }

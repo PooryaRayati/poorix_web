@@ -966,6 +966,7 @@ span {
     border-radius: 20px;
     margin-inline: 30px;
     margin-top: 20px;
+    
 }
 
 .new_icon {
@@ -1005,7 +1006,12 @@ button {
 .info1 p {
     font-size: 1rem;
     line-height: 2.5rem;
+    line-height: 1,8;
+    
+    
 }
+
+
 
 a {
     text-decoration: none;
