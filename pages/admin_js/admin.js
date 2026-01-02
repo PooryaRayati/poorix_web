@@ -90,8 +90,22 @@ function offer() {
         method: "GET",
 
     })
-        .then((res) => res.json())
-        .then((data) => all_user_data = data);
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("به مشکل برخوردیم دو باره تلاش کنید")
+            }
+            return response.json();
+        })
+        .then(data2 => all_user_data = data2)
+        .catch(error => {
+            console.log(error)
+            notif_p.textContent = "خطا در برقراری ارتباط"
+            notif_p.style.color = "rgba(255, 0, 0, 1)"
+            notification.style.display = "flex"
+            setTimeout(function () { notification.style.display = "none", notif_p.style.color = "rgba(255, 255, 255, 1)" }, 6000)
+        })
+
+
 
     fetch("https://68b33375c28940c9e69e683e.mockapi.io/api_poorix/v1/products", {
         method: "GET",
@@ -832,8 +846,8 @@ function get_ticket() {
 
             let tiket_id = all_ticket[tickets].id
             send_answer.addEventListener("click", function () {
-               
-                num_o_ticket_sp.textContent = notif_ticket-1
+
+                num_o_ticket_sp.textContent = notif_ticket - 1
                 fetch("https://68b33375c28940c9e69e683e.mockapi.io/api_poorix/v1/ticket", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
@@ -854,7 +868,7 @@ function get_ticket() {
         num_o_ticket_sp.textContent = notif_ticket
     }
 
-    if(all_ticket.length === 0){
+    if (all_ticket.length === 0) {
         const dont_exist = document.createElement("h2")
         dont_exist.textContent = "هیچ تیکتی موجود نمیباشد"
         dont_exist.style.backgroundColor = "rgba(255, 101, 101, 1)"
@@ -869,10 +883,10 @@ function get_ticket() {
 
 
 
-setTimeout(get_ticket, 2000)
-setTimeout(s, 1500)
-setTimeout(get_product, 1500)
-setTimeout(get_users, 1500)
+setTimeout(get_ticket, 3000)
+setTimeout(s, 3000)
+setTimeout(get_product, 3000)
+setTimeout(get_users, 3000)
 
 
 row1.addEventListener("click", function () {
