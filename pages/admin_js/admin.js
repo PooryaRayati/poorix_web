@@ -75,7 +75,7 @@ let all_offer_data = []
 let all_user_data = []
 let all_order = []
 let all_products = []
-let all_offer_data_call = []
+
 let all_ticket = []
 
 function offer() {
@@ -90,22 +90,8 @@ function offer() {
         method: "GET",
 
     })
-        .then(response => {
-            if (!response.ok) {
-                throw new Error("به مشکل برخوردیم دو باره تلاش کنید")
-            }
-            return response.json();
-        })
-        .then(data2 => all_user_data = data2)
-        .catch(error => {
-            console.log(error)
-            notif_p.textContent = "خطا در برقراری ارتباط"
-            notif_p.style.color = "rgba(255, 0, 0, 1)"
-            notification.style.display = "flex"
-            setTimeout(function () { notification.style.display = "none", notif_p.style.color = "rgba(255, 255, 255, 1)" }, 6000)
-        })
-
-
+        .then((res) => res.json())
+        .then((data) => all_user_data = data);
 
     fetch("https://68b33375c28940c9e69e683e.mockapi.io/api_poorix/v1/products", {
         method: "GET",
@@ -118,16 +104,6 @@ function offer() {
     })
         .then((res) => res.json())
         .then((data) => all_products = data);
-
-
-
-
-    fetch("https://68ed2ee7eff9ad3b1404d776.mockapi.io/api/v1/offer", {
-        method: "GET",
-
-    })
-        .then((res) => res.json())
-        .then((data) => all_offer_data_call = data);
 
     fetch("https://68b33375c28940c9e69e683e.mockapi.io/api_poorix/v1/ticket", {
         method: "GET",
@@ -741,7 +717,10 @@ function get_users() {
         }
         num_o_order_sp.textContent = notif_order
     }
-    for (hr in all_offer_data_call) {
+}
+
+function get_offer_code() {
+    for (hr in all_offer_data) {
         const svgNSo = "http://www.w3.org/2000/svg";
         const svgo = document.createElementNS(svgNSo, "svg");
         svgo.setAttribute("width", "44");
@@ -754,13 +733,13 @@ function get_users() {
         svgo.style.color = "red"
         const offer_box = document.createElement("div")
         const offer_p = document.createElement("span")
-        offer_p.textContent = all_offer_data_call[hr].tk_p
+        offer_p.textContent = all_offer_data[hr].tk_p
         offer_box.append(svgo)
         offer_box.append(offer_p)
-        offer_box.append(all_offer_data_call[hr].offer_code)
+        offer_box.append(all_offer_data[hr].offer_code)
         offer_box.setAttribute("class", "offer_box_js")
         tk_codes.append(offer_box)
-        let ID_offer = all_offer_data_call[hr].id
+        let ID_offer = all_offer_data[hr].id
         svgo.addEventListener("click", function () {
             notif_p.textContent = "کد تخفیف  حذف شد"
             notif_p.style.color = "rgba(255, 0, 0, 1)"
@@ -774,7 +753,6 @@ function get_users() {
         })
     }
 }
-
 
 
 function get_ticket() {
@@ -882,11 +860,15 @@ function get_ticket() {
 }
 
 
-
-setTimeout(get_ticket, 3000)
-setTimeout(s, 3000)
-setTimeout(get_product, 3000)
-setTimeout(get_users, 3000)
+setTimeout(function(){get_ticket(),s(),get_product(),get_users(),get_offer_code()},3500)
+setTimeout(function(){
+    if(user_n.textContent == "--" || tk_code.textContent == "--" ){
+         notif_p.textContent = "خطا در برقراری ارتباط"
+            notif_p.style.color = "rgba(255, 0, 0, 1)"
+            notification.style.display = "flex"
+            setTimeout(function () { notification.style.display = "none", notif_p.style.color = "rgba(255, 255, 255, 1)" }, 2000)
+    }
+},3600)
 
 
 row1.addEventListener("click", function () {

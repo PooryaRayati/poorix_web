@@ -150,22 +150,7 @@ img {
     opacity: .8;
 }
 
-.box2 {
-    height: 250px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    justify-content: center;
-    background: #020024;
-    background: linear-gradient(182deg, rgba(2, 0, 36, 1) 0%, rgba(255, 255, 255, 1) 100%);
-    padding-inline: 20px;
-    transition: all 1.5s ease-out;
-    padding-top: 40px;
-    border-radius: 10px;
-    background-color: #ffffff;
-    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
-}
+
 
 .gold_icon{
     position: absolute;
@@ -173,19 +158,19 @@ img {
     right: 10px;
 }
 
-.box1 {
+.box1,.box2 {
     position: relative;
-    height: 250px;
+    height: 280px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
     text-align: center;
-    justify-content: center;
+    justify-content: start;
     background: #020024;
     background: linear-gradient(182deg, rgba(2, 0, 36, 1) 0%, rgba(255, 255, 255, 1) 100%);
     padding-inline: 20px;
-    transition: all 1.5s ease-in-out;
-    padding-top: 40px;
+    transition: all 1s ease;
+    padding-top: 10px;
     border-radius: 10px;
     background-color: #ffffff;
     box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
@@ -200,20 +185,24 @@ img {
     height: 320px;
 }
 
-.box2 button {
-    background-color: rgb(2, 95, 17);
+.box1 button:hover{
+    background-color: #0fb40050;
+}
+
+.box1 button,.box2 button {
+    color: rgb(2, 95, 17);
     padding-inline: 30px;
-    border: none;
-    color: aliceblue;
+    display: flex;
+    align-items: center;
+    
+    border: solid 2px rgb(2, 95, 17);
     border-radius: 5px;
 }
 
-.box1 button {
-    background-color: rgb(2, 95, 17);
-    padding-inline: 30px;
-    border: none;
-    color: aliceblue;
-    border-radius: 5px;
+.box1 a , .box2 a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .box1 img {
@@ -728,15 +717,15 @@ span {
 }
 
 .login_but {
-    background: #020024;
-    background: linear-gradient(277deg, rgba(2, 0, 36, 0.86) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 238, 255, 1) 100%);
-    color: #eeecec;
+    
+    color: #1543c2;
     opacity: 0.9;
+    border: solid #1543c2 1px;
 
     padding-top: 5px;
     padding-bottom: 5px;
     padding-inline: 10px;
-    border: none;
+
     border-radius: 10px;
     display: flex;
     box-shadow: rgb(19, 21, 22) 0px 20px 30px -10px;
