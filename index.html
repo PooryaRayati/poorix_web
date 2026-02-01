@@ -14,6 +14,19 @@
     <header>
         <div class="header">
 
+            <div class="search_boxes">
+                <div class="search_box" >
+                    <svg xmlns="http://www.w3.org/2000/svg" style="opacity: 0.7;" width="30" height="30" viewBox="0 0 24 24">
+                        <path fill="currentColor"
+                            d="M21.07 16.83L19 14.71a3.08 3.08 0 0 0-3.4-.57l-.9-.9a7 7 0 1 0-1.41 1.41l.89.89a3 3 0 0 0 .53 3.46l2.12 2.12a3 3 0 0 0 4.24 0a3 3 0 0 0 0-4.29m-8.48-4.24a5 5 0 1 1 0-7.08a5 5 0 0 1 0 7.08m7.07 7.07a1 1 0 0 1-1.42 0l-2.12-2.12a1 1 0 0 1 0-1.42a1 1 0 0 1 1.42 0l2.12 2.12a1 1 0 0 1 0 1.42" />
+                    </svg>
+                    <input id="search_input" type="text" placeholder="جست و جو  ...">
+                    <svg id="close_search" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.7;" width="30" height="30" viewBox="0 0 20 20"><path fill="currentColor" d="m12.12 10l3.53 3.53l-2.12 2.12L10 12.12l-3.54 3.54l-2.12-2.12L7.88 10L4.34 6.46l2.12-2.12L10 7.88l3.54-3.53l2.12 2.12z"/>
+                    </svg>
+                    <div class="suggestion"></div>
+                </div>
+            </div>
+
             <div class="mobile_icons">
                 <a href="./pages/taeed.html">
                     <div class="btn_log">
@@ -26,15 +39,15 @@
                         </button>
                     </div>
                 </a>
-
+                
                 <div class="menu">
-                    <a href="./pages/suupport.html">
-                        <div class="btn_log">
-                            <button class="login_but">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M18.72 14.76c.35-.85.54-1.76.54-2.76c0-.72-.11-1.41-.3-2.05c-.65.15-1.33.23-2.04.23A9.07 9.07 0 0 1 9.5 6.34a9.2 9.2 0 0 1-4.73 4.88c-.04.25-.04.52-.04.78A7.27 7.27 0 0 0 12 19.27c1.05 0 2.06-.23 2.97-.64c.57 1.09.83 1.63.81 1.63c-1.64.55-2.91.82-3.78.82c-2.42 0-4.73-.95-6.43-2.66a9 9 0 0 1-2.24-3.69H2v-4.55h1.09a9.09 9.09 0 0 1 15.33-4.6a9 9 0 0 1 2.47 4.6H22v4.55h-.06L18.38 18l-5.3-.6v-1.67h4.83zm-9.45-2.99c.3 0 .59.12.8.34a1.136 1.136 0 0 1 0 1.6c-.21.21-.5.33-.8.33c-.63 0-1.14-.5-1.14-1.13s.51-1.14 1.14-1.14m5.45 0c.63 0 1.13.51 1.13 1.14s-.5 1.13-1.13 1.13s-1.14-.5-1.14-1.13a1.14 1.14 0 0 1 1.14-1.14"/></svg>
-                            </button>
-                        </div>
-                    </a>
+                    <button id="search">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M21.07 16.83L19 14.71a3.08 3.08 0 0 0-3.4-.57l-.9-.9a7 7 0 1 0-1.41 1.41l.89.89a3 3 0 0 0 .53 3.46l2.12 2.12a3 3 0 0 0 4.24 0a3 3 0 0 0 0-4.29m-8.48-4.24a5 5 0 1 1 0-7.08a5 5 0 0 1 0 7.08m7.07 7.07a1 1 0 0 1-1.42 0l-2.12-2.12a1 1 0 0 1 0-1.42a1 1 0 0 1 1.42 0l2.12 2.12a1 1 0 0 1 0 1.42" />
+                        </svg>
+                    </button>
+                    
                 </div>
             </div>
 
@@ -50,7 +63,6 @@
                             <span>ورود</span>
                         </button>
                     </a>
-
                 </div>
                 <a href="./pages/new.html">جدید ترین ها</a>
                 <a href="./pages/suupport.html">پشتیبانی</a>
@@ -73,7 +85,8 @@
                     <li><a href="./pages/gold buy.html">خرید طلایی</a></li>
                     <li><a href="./pages/new.html">جدید ترین ها</a></li>
                     <li><a href="./pages/your_orders.html">سفارشات شما</a></li>
-                    <li id="li_exit"><a id="exit" href="index.html" style="border-radius: 7px;padding:5px;">خروج از حساب کاربری</a></li>
+                    <li id="li_exit"><a id="exit" href="index.html" style="border-radius: 7px;padding:5px;">خروج از حساب
+                            کاربری</a></li>
 
                 </ul>
             </div>
@@ -294,7 +307,7 @@
     <br>
     <hr>
     <br>
-    
+
     <div class="boxes">
         <div class="bg">
             <div class="box1">

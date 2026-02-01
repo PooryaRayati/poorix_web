@@ -43,7 +43,7 @@
 
     .price span {
         font-size: 12px;
-        
+
     }
 
 }
@@ -58,42 +58,45 @@
         text-align: center;
     }
 
-    .body_box{
+    .body_box {
         flex-direction: column;
         gap: 30px;
     }
 
-    .body_right{
+    .body_right {
         width: 90%;
     }
 
-    .parents{
+    .parents {
         flex-direction: column;
         gap: 20px;
         align-items: center;
     }
 
-    .E_l, .E_r{
+    .E_l,
+    .E_r {
         width: 88%;
     }
 
-    .buy_box{
+    .buy_box {
         text-align: center;
     }
 
-    .buy_role{
+    .buy_role {
         font-size: 13px;
     }
 
-    .E_l p, .E_r p , .buy_box p {
+    .E_l p,
+    .E_r p,
+    .buy_box p {
         font-size: 13px;
     }
 
-    ::placeholder{
+    ::placeholder {
         font-size: 13px;
     }
 
-    button{
+    button {
         font-size: 15px;
     }
 }
@@ -122,6 +125,10 @@
 
     .lines span {
         font-size: 12px;
+    }
+
+    .search_box {
+        width: 60%;
     }
 
 
